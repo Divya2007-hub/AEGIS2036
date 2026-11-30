@@ -66,7 +66,7 @@ git remote add origin 'https://github.com/YOUR-ACCOUNT/YOUR-REPO.git'
 git push -u origin main
 ```
 
-1. In Render, choose **New → Blueprint**, connect the repository, and apply the root `render.yaml`. It provisions a paid single-instance service with a persistent disk for SQLite. Set `GEMINI_API_KEY` on Render only if you want Live AI. Copy the backend HTTPS origin. [Render Blueprint reference](https://render.com/docs/blueprint-spec)
+1. In Render, choose **New → Blueprint**, connect the repository, and apply the root `render.yaml`. It provisions a free instance with temporary SQLite storage. Run history may reset when Render restarts or redeploys the service. Set `GEMINI_API_KEY` on Render only if you want Live AI. Copy the backend HTTPS origin. [Render Blueprint reference](https://render.com/docs/blueprint-spec)
 2. In Vercel, import the same repository, set **Root Directory** to `frontend`, use the Vite preset, and set `VITE_API_URL` to the Render origin before deployment. The SPA rewrite handles direct navigation to application routes. [Vercel Vite deployment guide](https://vercel.com/docs/frameworks/frontend/vite)
 3. In Render, update `CORS_ORIGINS` to include the exact Vercel HTTPS origin. Add specific preview origins only when needed. Once Render finishes restarting, open Vercel, launch the offline demo, approve an action, and reopen it from history.
 
