@@ -1,0 +1,83 @@
+[
+  {
+    "id": "water",
+    "title": "Urban water shortage",
+    "scenario": "Urban water supply decreases by 40% by 2036.",
+    "objective": "Maintain equitable access to essential water services.",
+    "stakeholders": [
+      "Households",
+      "utilities",
+      "hospitals"
+    ],
+    "constraint": "Emergency spending and network capacity",
+    "assumption": "Assumes the supply reduction persists.",
+    "cause": "Water supply falls",
+    "first": "Reservoir reserves shrink",
+    "second": "Service interruptions increase",
+    "third": "Public health services face strain",
+    "best": "Targeted leak repair reduces losses",
+    "expected": "Seasonal restrictions contain demand",
+    "worst": "Repeated outages disrupt essential services",
+    "challenge": "Metered demand may omit losses from unmetered pipes.",
+    "evidence": "Published demand and leakage baselines",
+    "action": "Deploy leak detection and repair",
+    "owner": "Utility operations",
+    "alternative": "Phase conservation measures by district",
+    "likelihood": 4,
+    "impact": 5
+  },
+  {
+    "id": "supplier",
+    "title": "Supplier shutdown",
+    "scenario": "A manufacturing company's primary supplier unexpectedly shuts down.",
+    "objective": "Maintain delivery continuity without compromising quality.",
+    "stakeholders": [
+      "Production teams",
+      "customers",
+      "alternative suppliers"
+    ],
+    "constraint": "Qualified inventory and supplier lead times",
+    "assumption": "Assumes there is no immediate like-for-like replacement.",
+    "cause": "Primary supplier closes",
+    "first": "Component inventory declines",
+    "second": "Production shifts are cut",
+    "third": "Customer deliveries slip",
+    "best": "A qualified backup absorbs demand",
+    "expected": "Inventory buffers cover priority orders",
+    "worst": "Extended shortages trigger contract penalties",
+    "challenge": "Backup capacity may disappear when peers seek the same stock.",
+    "evidence": "Verified capacity and qualification lead times",
+    "action": "Qualify a secondary supplier",
+    "owner": "Procurement",
+    "alternative": "Redesign around broadly available parts",
+    "likelihood": 5,
+    "impact": 4
+  },
+  {
+    "id": "fleet",
+    "title": "Electric public transport",
+    "scenario": "A city replaces 50% of its public transportation fleet with electric vehicles.",
+    "objective": "Reduce fleet emissions while preserving route reliability.",
+    "stakeholders": [
+      "Riders",
+      "transit operators",
+      "utilities"
+    ],
+    "constraint": "Depot charging capacity and capital budget",
+    "assumption": "Assumes the replacement target spans several procurement cycles.",
+    "cause": "Fleet electrification begins",
+    "first": "Depot electricity demand rises",
+    "second": "Charging queues restrict vehicle availability",
+    "third": "Service frequency falls",
+    "best": "Depot upgrades support reliable service",
+    "expected": "Staggered charging controls service losses",
+    "worst": "Grid delays leave vehicles idle",
+    "challenge": "Averages conceal winter range and peak charging demand.",
+    "evidence": "Route-level duty cycles and utility capacity",
+    "action": "Pilot charging against peak duty cycles",
+    "owner": "Transit engineering",
+    "alternative": "Electrify predictable routes first",
+    "likelihood": 3,
+    "impact": 4
+  }
+]
