@@ -17,6 +17,7 @@ from pydantic import BaseModel, ConfigDict, Field, StringConstraints, Validation
 
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
+load_dotenv(Path("/etc/secrets/aegis.env"))
 DEMOS = {item["id"]: item for item in json.loads((ROOT / "demos.json").read_text(encoding="utf-8"))}
 Short = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
 Notes = Annotated[list[Short], Field(min_length=1, max_length=8)]
